@@ -1,0 +1,36 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "RaceSimulator",
+            "request": "launch",
+            "mainClass": "simulation.RaceSimulator",
+            "projectName": "F1Simulator_21b040d"
+        },
+        {
+            "type": "java",
+            "name": "CsvReader",
+            "request": "launch",
+            "mainClass": "io.CsvReader",
+            "projectName": "F1Simulator_21b040d"
+        },
+        {
+            "type": "java",
+            "name": "Driver",
+            "request": "launch",
+            "mainClass": "model.Driver",
+            "projectName": "F1Simulator_21b040d"
+        },
+        {
+            "type": "java",
+            "name": "Run Driver",
+            "request": "launch",
+            "mainClass": "model.Driver",
+            "projectName": "F1Simulator"
+        }
+    ]
+}
